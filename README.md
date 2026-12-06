@@ -124,3 +124,7 @@ Bu kütüphaneyi çalışmalarınızda kullanırsanız, lütfen atıf yapın: [C
 *"Yerli ve Milli NLP'nin Sesi"*
 
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>

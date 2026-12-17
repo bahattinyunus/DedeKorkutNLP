@@ -23,7 +23,7 @@
 
 ---
 
-## � Vizyon (The Vision)
+## • Vizyon (The Vision)
 
 **DedeKorkutNLP**, sıradan bir doğal dil işleme kütüphanesi değildir. O, Türkçenin derin, karmaşık ve şiirsel yapısını dijital çağa taşıyan bir **"Bilge Ajan"**dır (Sage Agent).
 
@@ -45,7 +45,7 @@ Bin yıl önce Dede Korkut, kopuzuyla Oğuz boylarının hikayelerini anlatırd�
 
 ---
 
-## � Kurulum (Installation)
+## • Kurulum (Installation)
 
 Geleceğe bir adım atın:
 
@@ -88,7 +88,7 @@ print(f"✨ Bilgelik Skoru (Semantic Similarity): {score}")
 
 ---
 
-## �️ Yol Haritası (Roadmap)
+## •️ Yol Haritası (Roadmap)
 
 ```mermaid
 graph LR
